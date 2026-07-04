@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Untuk Biyaaaa ❤️</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+body{
+font-family:Arial,sans-serif;
+background:linear-gradient(-45deg,#ff758c,#ff7eb3,#ffd3e0,#ffe8f0);
+background-size:400% 400%;
+animation:bg 10s ease infinite;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+overflow:hidden;
+}
+@keyframes bg{
+0%{background-position:0% 50%;}
+50%{background-position:100% 50%;}
+100%{background-position:0% 50%;}
+}
+.card{
+background:rgba(255,255,255,.95);
+padding:35px;
+border-radius:25px;
+max-width:550px;
+text-align:center;
+box-shadow:0 15px 35px rgba(0,0,0,.2);
+z-index:10;
+}
+h1{
+color:#ff2d55;
+margin-bottom:20px;
+}
+p{
+font-size:18px;
+line-height:1.8;
+color:#444;
+}
+button{
+margin-top:25px;
+padding:14px 30px;
+border:none;
+border-radius:30px;
+background:#ff2d55;
+color:#fff;
+font-size:17px;
+cursor:pointer;
+transition:.3s;
+}
+button:hover{
+transform:scale(1.08);
+}
+.heart{
+position:absolute;
+color:#ff2d55;
+font-size:20px;
+animation:fall linear infinite;
+}
+@keyframes fall{
+0%{transform:translateY(-100px);}
+100%{transform:translateY(110vh);}
+}
+</style>
+</head>
+<body>
+
+<div class="card">
+<h1>💗 Untuk Biyaaaa 💗</h1>
+
+<p>
+Hai, Biyaaaa... 🤍<br><br>
+
+Aku tahu mungkin kata "maaf" nggak akan langsung menghapus rasa kecewa yang pernah kamu rasakan. Tapi hari ini aku ingin jujur dari hati yang paling dalam.
+
+Maaf kalau sikap, ucapan, atau keegoisanku pernah membuatmu terluka. Itu bukan sesuatu yang ingin aku banggakan, justru menjadi penyesalan yang terus aku ingat.
+
+Aku nggak memaksamu untuk kembali seperti dulu. Aku cuma berharap kamu tahu kalau permintaan maaf ini benar-benar tulus.
+
+Terima kasih karena pernah hadir dan memberi warna dalam hari-hariku. Semoga kamu selalu sehat, bahagia, dan semua impianmu tercapai.
+
+Kalau suatu hari nanti kamu bisa memaafkanku, itu akan menjadi hadiah paling indah yang pernah aku terima.
+
+🤍 Maaf ya, Biyaaaa.
+
+— Dari seseorang yang masih sangat peduli padamu.
+</p>
+
+<button onclick="alert('Makasih ya Biyaaaa sudah meluangkan waktu membaca semuanya. Semoga kamu selalu bahagia. ❤️')">
+Klik di sini ❤️
+</button>
+
+</div>
+
+<script>
+for(let i=0;i<40;i++){
+let h=document.createElement("div");
+h.className="heart";
+h.innerHTML="❤";
+h.style.left=Math.random()*100+"%";
+h.style.animationDuration=(3+Math.random()*5)+"s";
+h.style.fontSize=(15+Math.random()*25)+"px";
+h.style.animationDelay=Math.random()*5+"s";
+document.body.appendChild(h);
+}
+</script>
+
+</body>
+</html>
